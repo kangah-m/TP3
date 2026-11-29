@@ -39,6 +39,10 @@ Rôle du healthcheck de db et de service_healthy dans depends_on : Sans healthch
 
 PARTIE 2
 
+
+<img width="663" height="379" alt="image" src="https://github.com/user-attachments/assets/7f757423-5b2a-49fd-868f-1680ff619515" />
+
+
 Q1.
 
 <img width="634" height="237" alt="Capture d&#39;écran 2026-11-29 120330" src="https://github.com/user-attachments/assets/e4fdad71-53ad-4640-9d5c-8237cc614147" />
@@ -52,6 +56,14 @@ Q3.
 L'option -v supprime tous les volumes nommés rattachés aux services du fichier Compose (comme tp3_db-data et tp3_minio-data), ce qui efface définitivement les données persistées (bases de données, fichiers/objets stockés, états applicatifs) sans demande de confirmation. Sans sauvegarde externe récente, la perte de données est irréversible et peut provoquer une indisponibilité majeure ou une perte d'historique métier.
 
 PARTIE 3
+
+<img width="664" height="435" alt="image" src="https://github.com/user-attachments/assets/28bd4554-defe-44fd-97d5-a28ea2faa1b7" />
+
+
+<img width="661" height="320" alt="image" src="https://github.com/user-attachments/assets/5b4f6d38-2831-440f-abc0-10794139f33f" />
+
+<img width="723" height="586" alt="Capture d&#39;écran 2026-11-29 124915" src="https://github.com/user-attachments/assets/1522eb7b-4eda-47af-bc7a-2d3c99943d10" />
+
 
 Q1.
 
