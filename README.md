@@ -84,6 +84,10 @@ Pourquoi initialiser() reste nécessaire malgré depends_on : depends_on (même 
 
 PARTIE 4
 
+
+<img width="706" height="147" alt="Capture d&#39;écran 2026-11-29 125020" src="https://github.com/user-attachments/assets/fce35cc8-e9a0-4e27-ab7e-1dcb019e3284" />
+
+
 Q1.
 
 Ce que montre docker compose config et où disparaît le secret : docker compose config affiche la configuration finale résolue où ${POSTGRES_PASSWORD} est remplacé par la valeur lue dans .env (app_mdp). Le secret n'a pas disparu de la machine (il reste dans .env sur la VM et dans l'environnement/volume), mais il a disparu du fichier docker-compose.yml et donc seulement du dépôt Git (à condition que .env soit bien ignoré).
