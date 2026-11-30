@@ -1,5 +1,5 @@
 # TP3
-je suis KANGAH KOUAME LUC-MARTIAL, Etudiant en administration systèmes/DevOps/ développement backend ayant conçu et validé une stack multi-conteneurs Docker Compose intégrant une API Flask, PostgreSQL et MinIO. Compétences mises en pratique: réseaux Docker isolés et résolution DNS interne, persistance par volumes, tests, d'API multipart(curl, hôte) sécurisations des secrets via .env.
+je suis KANGAH KOUAME LUC-MARTIAL, Etudiant en L3 SI Option BDGL. Dans la réalisation de ce TP je me suis mis dans la peau d'un étudiant en administration systèmes/DevOps/ développement backend pour concevoir et validé une stack multi-conteneurs Docker Compose intégrant une API Flask, PostgreSQL et MinIO. Compétences mises en pratique: réseaux Docker isolés et résolution DNS interne, persistance par volumes, tests, d'API multipart(curl, hôte) sécurisations des secrets via .env.
 
 
 COMPTE RENDU
